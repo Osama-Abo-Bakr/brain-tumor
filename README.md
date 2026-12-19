@@ -10,6 +10,19 @@ An end-to-end deep learning application for detecting brain tumors in MRI images
 
 > **Disclaimer:** This system is for **educational and research purposes only**. It is **not intended for clinical diagnosis**.
 
+## Model Performance
+
+YOLOv26s fine-tuned for brain tumor detection, evaluated on the validation set (203 MRI images):
+
+| Metric | Value |
+|---|---|
+| Precision | **0.80** |
+| Recall | **0.79** |
+| mAP@50 | **0.83** |
+| mAP@50-95 | **0.62** |
+
+Inference runs through the FastAPI `/predict` endpoint with a confidence threshold of 0.80.
+
 ---
 
 ## System Architecture
